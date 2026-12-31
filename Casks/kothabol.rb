@@ -1,6 +1,6 @@
 cask "kothabol" do
-  version "0.1.1"
-  sha256 "ac234427a1016074c39a70c373ab590154d9a70bbf8752573478c8201a10485d"
+  version "0.1.2"
+  sha256 "0f5ac4c9da24a348aa63d990b59fea72633bee7448a18c9fce81f8f44e84ef5b"
 
   url "https://github.com/RafayethRafi/kothabol/releases/download/v#{version}/Kothabol-#{version}.dmg"
   name "Kothabol"
