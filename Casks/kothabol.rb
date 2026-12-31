@@ -8,7 +8,7 @@ cask "kothabol" do
   homepage "https://github.com/RafayethRafi/kothabol"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Kothabol.app"
 
